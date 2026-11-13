@@ -66,7 +66,8 @@ import 'github-markdown-css/github-markdown.css'
 // 菜单数据：标题 + 文件路径
 const mysqlMarkdown = [
 
-  { title: 'oracle 学习笔记', input: '/markdown/databases/oracle/_index.md' }
+  { title: 'oracle 学习笔记', input: '/markdown/databases/oracle/_index.md' },
+  { title: 'Windows 10 下 Oracle 修改内存参数导致无法启动的恢复实例（含原理解释）', input: '/markdown/databases/oracle/B903D2A65C824601B34DCD5D806CC096.md' }
 
 ]
 
