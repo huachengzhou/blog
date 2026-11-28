@@ -3,19 +3,24 @@
     <!-- 侧边栏 -->
     <el-aside
       :width="isCollapse ? '64px' : '200px'"
-      style="background-color: #2e3b4e; transition: width 0.3s; overflow: hidden;">
-      <el-menu
-        :default-active="activeMenu"
-        class="el-menu-vertical-demo"
-        background-color="#2e3b4e"
-        text-color="#fff"
-        active-text-color="#ffd04b"
-        router
-        :collapse="isCollapse"
-        collapse-transition>
-        <!-- 动态渲染菜单（使用递归组件） -->
-        <MenuItem v-for="item in menuList" :key="item.path" :menu="item"/>
-      </el-menu>
+      style="background-color: #2e3b4e; transition: width 0.3s;">
+
+      <!-- 使用 el-scrollbar 包裹，实现内部独立滚动 -->
+      <el-scrollbar style="height: 100%;">
+        <el-menu
+          :default-active="activeMenu"
+          class="el-menu-vertical-demo"
+          background-color="#2e3b4e"
+          text-color="#fff"
+          active-text-color="#ffd04b"
+          router
+          :collapse="isCollapse"
+          collapse-transition>
+          <!-- 动态渲染菜单（使用递归组件） -->
+          <MenuItem v-for="item in menuList" :key="item.path" :menu="item"/>
+        </el-menu>
+      </el-scrollbar>
+
     </el-aside>
 
     <!-- 主容器 -->

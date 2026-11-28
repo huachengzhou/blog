@@ -55,6 +55,36 @@ routes = routes.concat([
   }
 ])
 
+routes = routes.concat([
+  {
+    path: '/markdown/react/index',
+    name: 'markdown_react_index',
+    component: () => import('@/views/markdown/script/react/index.vue'),
+    meta: {
+      title: 'react',
+      icon: 'ChatRound'
+    }
+  },
+  {
+    path: '/markdown/vue3/index',
+    name: 'vue3_index',
+    component: () => import('@/views/markdown/script/vue3/index.vue'),
+    meta: {
+      title: 'vue3',
+      icon: 'ChatRound'
+    }
+  },
+  {
+    path: '/markdown/vue2/index',
+    name: 'vue2_index',
+    component: () => import('@/views/markdown/script/vue2/index.vue'),
+    meta: {
+      title: 'vue2',
+      icon: 'ChatRound'
+    }
+  }
+])
+
 const markdownRouter = {
   path: '/markdown',
   meta: {

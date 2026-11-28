@@ -3,11 +3,16 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "fly": "set NODE_OPTIONS=--openssl-legacy-provider && vue-cli-service serve",
     "serve": "vue-cli-service serve",
     "dev": "vue-cli-service serve",
     "start": "vue-cli-service serve",
     "build": "vue-cli-service build",
     "lint": "vue-cli-service lint"
+  },
+  "_comments": {
+    "fly": "高版本 Node (>=17) 使用此脚本启动，因 OpenSSL 3 兼容问题",
+    "serve": "常规启动脚本"
   },
   "dependencies": {
     "@element-plus/icons-vue": "^2.3.2",
