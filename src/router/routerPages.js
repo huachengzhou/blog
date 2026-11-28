@@ -11,15 +11,6 @@ const baseRouters = [
     }
   },
   {
-    path: '/statistics',
-    name: 'Statistics',
-    component: () => import('@/views/statistics/index.vue'),
-    meta: {
-      title: '数据统计',
-      icon: 'DataBoard'
-    }
-  },
-  {
     path: '/docOldPage',
     name: 'DocOldPage',
     component: () => import('@/views/docOldPage/index.vue'),
@@ -27,16 +18,25 @@ const baseRouters = [
       title: '旧文档',
       icon: 'Star'
     }
-  },
-  {
-    path: '/help',
-    name: 'HelpCenter',
-    component: () => import('@/views/help/index.vue'),
-    meta: {
-      title: '帮助中心',
-      icon: 'Help'
-    }
   }
+  // {
+  //   path: '/statistics',
+  //   name: 'Statistics',
+  //   component: () => import('@/views/statistics/index.vue'),
+  //   meta: {
+  //     title: '数据统计',
+  //     icon: 'DataBoard'
+  //   }
+  // },
+  // {
+  //   path: '/help',
+  //   name: 'HelpCenter',
+  //   component: () => import('@/views/help/index.vue'),
+  //   meta: {
+  //     title: '帮助中心',
+  //     icon: 'Help'
+  //   }
+  // }
 ]
 
 const userRouter = {
@@ -114,14 +114,17 @@ const systemRouter = {
 
 // 生成树形菜单
 const menuTree = baseRouters.concat([])
-menuTree.push(Object.create(
-  Object.getPrototypeOf(userRouter),
-  Object.getOwnPropertyDescriptors(userRouter)
-))
-menuTree.push(Object.create(
-  Object.getPrototypeOf(systemRouter),
-  Object.getOwnPropertyDescriptors(systemRouter)
-))
+
+// menuTree.push(Object.create(
+//   Object.getPrototypeOf(userRouter),
+//   Object.getOwnPropertyDescriptors(userRouter)
+// ))
+
+// menuTree.push(Object.create(
+//   Object.getPrototypeOf(systemRouter),
+//   Object.getOwnPropertyDescriptors(systemRouter)
+// ))
+
 menuTree.push(Object.create(
   Object.getPrototypeOf(markdownRouter),
   Object.getOwnPropertyDescriptors(markdownRouter)

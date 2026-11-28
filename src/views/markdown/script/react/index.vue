@@ -1,4 +1,3 @@
-
 <template>
   <div class="markdown-layout">
     <!-- 左侧：内容展示区 -->
@@ -67,7 +66,8 @@ import 'github-markdown-css/github-markdown.css'
 // 菜单数据：标题 + 文件路径
 const mysqlMarkdown = [
 
-  { title: 'react举例', input: '/markdown/script/react/index.md' }
+  { title: 'react举例', input: '/markdown/script/react/index.md' },
+  { title: 'React基础-上', input: '/markdown/script/react/React基础-上.md' }
 
 ]
 
